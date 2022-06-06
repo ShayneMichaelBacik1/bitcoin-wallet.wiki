@@ -1,0 +1,2 @@
+Welcome to the bitcoin-wallet wiki! Lets start offby introducing ourselves. Iam shayne Bacik a cell,block,product ghost.I fly threw  the blockchainatexcessive  speed  rates and im better  than A.I trading. This is a must wehelp follow  treat and  respect oneanother  greed will set us up  for failure instead lets  rejoice aand help one another  earn more  profits,mining deposits, block rewards and  inflation rewards.Lets  give eachother a  winning hand ,where we are  fruitful for many years. Good luck  thank you Yours truly Shayne Bacik
+
